@@ -12,6 +12,7 @@ export const services = [
     slug: "ai-marketing-strategy",
     title: "AI Marketing Strategy",
     icon: Rocket,
+    image: "/images/services/ai-marketing.webp",
     short:
       "Build a practical AI-powered marketing roadmap that turns data, content, and campaigns into measurable growth.",
     benefits: [
@@ -33,6 +34,7 @@ export const services = [
     slug: "social-media-marketing",
     title: "Social Media Marketing",
     icon: Share2,
+    image: "/images/services/social-media.webp",
     short:
       "Plan, create, and optimize social content that builds authority and attracts the right audience.",
     benefits: [
@@ -54,6 +56,7 @@ export const services = [
     slug: "seo-optimization",
     title: "SEO Optimization",
     icon: Search,
+    image: "/images/services/seo.webp",
     short:
       "Improve search visibility with technical SEO, content planning, and AI-assisted keyword intelligence.",
     benefits: [
@@ -75,6 +78,7 @@ export const services = [
     slug: "paid-ads-consulting",
     title: "Paid Ads Consulting",
     icon: Megaphone,
+    image: "/images/services/paid-ads.webp",
     short:
       "Design smarter ad funnels with better targeting, messaging, landing pages, and budget decisions.",
     benefits: [
@@ -96,6 +100,7 @@ export const services = [
     slug: "content-marketing",
     title: "Content Marketing",
     icon: BarChart3,
+    image: "/images/services/content-marketing.webp",
     short:
       "Turn expertise into content systems that educate, build trust, and support sales conversations.",
     benefits: [
@@ -117,6 +122,7 @@ export const services = [
     slug: "ai-automation-for-business",
     title: "AI Automation for Business",
     icon: Bot,
+    image: "/images/services/ai-automation.webp",
     short:
       "Automate repetitive marketing and business tasks with practical AI workflows that save time.",
     benefits: [
